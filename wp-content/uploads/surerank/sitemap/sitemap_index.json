@@ -1,0 +1,26 @@
+[
+    {
+        "link": "http:\/\/localhost\/thedogplace\/post-type-page-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:10+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/thedogplace\/post-type-post-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:09+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/thedogplace\/post-type-product-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:11+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/thedogplace\/post-type-sureforms_form-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:11+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/thedogplace\/taxonomy-type-category-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:11+02:00"
+    },
+    {
+        "link": "http:\/\/localhost\/thedogplace\/taxonomy-type-product_cat-sitemap-1.xml",
+        "updated": "2026-06-25T15:29:11+02:00"
+    }
+]
